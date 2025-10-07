@@ -1,0 +1,17 @@
+torch
+torchvision
+segmentation-models-pytorch
+detectron2
+albumentations
+opencv-python
+rasterio
+shapely
+geopandas
+scikit-image
+pycocotools
+networkx
+wandb
+matplotlib
+tqdm
+pandas
+numpy
